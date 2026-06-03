@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-brand-navy font-sans text-ink antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.hero-fallback-bg {
+  background:
+    linear-gradient(180deg, rgba(7, 11, 24, 0.34), rgba(11, 16, 32, 0.72) 58%, rgba(7, 11, 24, 0.96)),
+    radial-gradient(circle at 24% 46%, rgba(139, 92, 246, 0.62), transparent 26%),
+    radial-gradient(circle at 72% 34%, rgba(34, 211, 238, 0.46), transparent 24%),
+    radial-gradient(circle at 52% 72%, rgba(79, 70, 229, 0.48), transparent 30%),
+    linear-gradient(145deg, #060a18 0%, #111827 42%, #1e1b4b 72%, #0b1020 100%);
+}
+
+.hero-skyline {
+  opacity: 0.72;
+  background:
+    linear-gradient(to top, rgba(7, 11, 24, 0.98), rgba(7, 11, 24, 0.55) 64%, transparent),
+    linear-gradient(90deg,
+      transparent 0 8%,
+      rgba(7, 11, 24, 0.88) 8% 15%,
+      transparent 15% 22%,
+      rgba(7, 11, 24, 0.9) 22% 29%,
+      transparent 29% 34%,
+      rgba(7, 11, 24, 0.94) 34% 48%,
+      transparent 48% 58%,
+      rgba(7, 11, 24, 0.88) 58% 65%,
+      transparent 65% 72%,
+      rgba(7, 11, 24, 0.92) 72% 80%,
+      transparent 80% 88%,
+      rgba(7, 11, 24, 0.9) 88% 95%,
+      transparent 95% 100%);
+  clip-path: polygon(0 70%, 10% 70%, 10% 47%, 17% 47%, 17% 72%, 25% 72%, 25% 40%, 31% 40%, 31% 73%, 38% 73%, 38% 16%, 46% 16%, 46% 72%, 57% 72%, 57% 46%, 64% 46%, 64% 72%, 72% 72%, 72% 52%, 80% 52%, 80% 72%, 90% 72%, 90% 58%, 96% 58%, 96% 72%, 100% 72%, 100% 100%, 0 100%);
+}
